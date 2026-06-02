@@ -1,0 +1,7 @@
+Roll: 34
+Name: ayush
+Maths: 25
+Physics: 45
+Chemistry: 39
+Total: 109
+Percent: 36.333333333333336%
